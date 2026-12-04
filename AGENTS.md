@@ -14,7 +14,7 @@ Canonical files:
   bus or a private one.
 - `.agents/skills/kde-nested/SKILL.md`: the skill body, including the knob table per
   consuming pod.
-- `.github/workflows/tag-on-merge.yml`: the CalVer tag and `CHANGELOG/` on merge,
+- `.github/workflows/tag-on-merge.yml`: the CalVer tag at every merge commit,
   installed by `bootstrap-repo-main`. Never hand-edit it.
 - `README.md`: the user overview only, never agent guidance.
 
